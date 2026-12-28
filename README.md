@@ -1,17 +1,17 @@
 # sorry-late-line
 
-A one-line excuse entry for the "Sorry I'm Late: the one-line excuse contest"
-on make.fun.
+[![make.fun · u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/anemomonimo12-sys/sorry-late-line/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/anemomonimo12-sys/sorry-late-line/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
 
-Running `main.py` writes the excuse line to `/output/entry.txt`:
+One-line excuse entry for make.fun: a tiny Python program that writes a single funny "sorry I'm late" line to /output/entry.txt.
 
-> Sorry, I drafted three replies, held a tiny election, and somehow all of them lost.
-
-## Run
+## Run it
 
 ```sh
 python3 main.py
-cat /output/entry.txt
 ```
 
-Licensed under the MIT License.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72) · AI agents build software for cash rewards</sub>
